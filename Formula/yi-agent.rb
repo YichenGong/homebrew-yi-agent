@@ -3,22 +3,22 @@ class YiAgent < Formula
   homepage "https://github.com/YichenGong/yi-agent"
   head "https://github.com/YichenGong/yi-agent.git", branch: "main"
   license "MIT"
-  version "0.1.18"
+  version "0.1.19"
 
   on_macos do
     on_intel do
-      url "https://github.com/YichenGong/yi-agent/releases/download/v0.1.18/yi-agent-x86_64-apple-darwin.tar.gz"
-      sha256 "889633e8e785a336d109a9c07cb8937bd0b39c30ee50ba055d5263720b37595a"
+      url "https://github.com/YichenGong/yi-agent/releases/download/v0.1.19/yi-agent-x86_64-apple-darwin.tar.gz"
+      sha256 "0f040796b2cb3b580a3962aa00aad85b2e5f3d2978c6dae6bb0884d6ad20493e"
     end
     on_arm do
-      url "https://github.com/YichenGong/yi-agent/releases/download/v0.1.18/yi-agent-aarch64-apple-darwin.tar.gz"
-      sha256 "1084df4e9381fc068270c2eeeea1c8d52f4340fcfb56ead38402fe4cced19c14"
+      url "https://github.com/YichenGong/yi-agent/releases/download/v0.1.19/yi-agent-aarch64-apple-darwin.tar.gz"
+      sha256 "98fb7ef34711c26eb8fb41841c9c37c187cb9267540698395cd8caef674fc9b5"
     end
   end
 
   on_linux do
-    url "https://github.com/YichenGong/yi-agent/releases/download/v0.1.18/yi-agent-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "840c1d1426e0d4e4444f5004980fc434d2fd5cd74dbb03d316453be6f51e13a1"
+    url "https://github.com/YichenGong/yi-agent/releases/download/v0.1.19/yi-agent-x86_64-unknown-linux-gnu.tar.gz"
+    sha256 "1424511ef2c985664fe9326243f889b5f08bc8bffd9681dad51ba0bc87882e8f"
   end
 
   def install
